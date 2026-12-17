@@ -14,7 +14,7 @@ I build mobile webviews and the tools that support them. My work includes in-app
 | **[ThanksTOTO](https://play.google.com/store/apps/details?id=io.finddy.toto) · Booking and branch operations** | Connected the app and booking webview, integrated payments, and built a reservation calendar and a sortable, paginated list for branch staff. |
 | **iM Bank · Group finance admin** | Built admin screens for managing members and schedules. |
 | **Hyundai Motor · Commerce** | Developed and maintained commerce sites and admin tools with Vue, Nuxt, and Vuex. |
-| **Studymoa · TypeScript migration** | Migrated JavaScript to TypeScript across the app and admin console and refactored React class components into function components. |
+| **Studymoa · Moim admin site** | Developed the admin site for a new community service with Next.js 13 and TypeScript, covering authentication, group and tag management, and Kakao Maps. Improved QR entry settings and booking auto-refresh in the existing admin console. |
 
 ## Experience
 
@@ -43,7 +43,7 @@ I build mobile webviews and the tools that support them. My work includes in-app
 | **[고마워토토](https://play.google.com/store/apps/details?id=io.finddy.toto) · 고객용 앱과 지점 관리자** | 고객용 앱에서 예약 웹뷰와 결제를 연동했습니다. 지점 관리자에서는 프로그램별 예약 캘린더와 정렬·페이지 이동이 가능한 목록을 구현했습니다. |
 | **iM뱅크 · 모임 금융 관리자** | 모임의 구성원과 일정을 확인하고 관리하는 화면을 개발했습니다. |
 | **현대자동차 커머스** | Vue·Nuxt·Vuex로 고객용 커머스, 임직원몰과 관리자 도구를 개발하고 유지보수했습니다. |
-| **스터디모아** | 앱과 관리자 화면의 JavaScript를 TypeScript로 전환하고, React 클래스 컴포넌트를 함수 컴포넌트로 바꿨습니다. |
+| **스터디모아 · 모임 관리자** | 신규 모임 서비스의 관리자 페이지를 Next.js 13과 TypeScript로 개발했습니다. 로그인 인증, 모임·태그그룹 관리, 카카오맵 연동을 구현하고, 기존 관리자에서는 QR 출입 설정과 예약 현황 자동 갱신을 개선했습니다. |
 
 ### 경력
 
